@@ -1,1 +1,2 @@
 2024-01-04 20:51 - initial commit: XGBoost Classification setup
+2024-01-26 16:15 - train baseline model: 2024-01-26 16:15
