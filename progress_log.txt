@@ -1,3 +1,4 @@
 2024-01-04 20:51 - initial commit: XGBoost Classification setup
 2024-01-26 16:15 - train baseline model: 2024-01-26 16:15
 2024-01-28 18:41 - tune hyperparameters: 2024-01-28 18:41
+2024-02-07 08:29 - add evaluation metrics: 2024-02-07 08:29
