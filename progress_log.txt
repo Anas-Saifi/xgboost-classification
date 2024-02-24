@@ -2,3 +2,4 @@
 2024-01-26 16:15 - train baseline model: 2024-01-26 16:15
 2024-01-28 18:41 - tune hyperparameters: 2024-01-28 18:41
 2024-02-07 08:29 - add evaluation metrics: 2024-02-07 08:29
+2024-02-24 21:40 - improve data preprocessing: 2024-02-24 21:40
