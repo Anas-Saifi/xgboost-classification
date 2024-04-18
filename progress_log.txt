@@ -7,3 +7,4 @@
 2024-03-12 14:11 - refactor training code: 2024-03-12 14:11
 2024-03-19 13:48 - add data visualization: 2024-03-19 13:48
 2024-04-17 14:50 - experiment with new features: 2024-04-17 14:50
+2024-04-18 15:20 - save best model checkpoint: 2024-04-18 15:20
