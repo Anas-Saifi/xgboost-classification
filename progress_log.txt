@@ -12,3 +12,4 @@
 2024-04-22 10:32 - fix training instability: 2024-04-22 10:32
 2024-04-24 18:04 - add learning rate scheduling: 2024-04-24 18:04
 2024-04-25 20:12 - train baseline model: 2024-04-25 20:12
+2024-05-01 21:10 - tune hyperparameters: 2024-05-01 21:10
