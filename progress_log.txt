@@ -57,3 +57,4 @@
 2025-07-08 18:47 - experiment with new features: 2025-07-08 18:47
 2025-07-15 14:42 - save best model checkpoint: 2025-07-15 14:42
 2025-07-25 15:04 - evaluate model performance: 2025-07-25 15:04
+2025-07-25 16:05 - fix training instability: 2025-07-25 16:05
