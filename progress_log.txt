@@ -73,3 +73,4 @@
 2025-10-23 16:13 - add learning rate scheduling: 2025-10-23 16:13
 2025-10-26 10:14 - train baseline model: 2025-10-26 10:14
 2025-11-02 12:06 - tune hyperparameters: 2025-11-02 12:06
+2025-11-16 13:55 - add evaluation metrics: 2025-11-16 13:55
