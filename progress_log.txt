@@ -98,3 +98,4 @@
 2026-05-21 15:48 - train baseline model: 2026-05-21 15:48
 2026-05-22 08:24 - tune hyperparameters: 2026-05-22 08:24
 2026-05-23 13:48 - add evaluation metrics: 2026-05-23 13:48
+2026-05-25 12:30 - improve data preprocessing: 2026-05-25 12:30
